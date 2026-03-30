@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jack Prentice — Portfolio</title>
+<style>
+  body { margin:0; font-family: Arial, sans-serif; background:#f9f8f6; color:#111; }
+  section { padding:80px 6vw; }
+  h1 { font-size:72px; margin:0 0 10px; }
+  h2 { font-size:32px; margin:0 0 40px; }
+  p { margin:0 0 40px; color:#555; }
+
+  .full { width:100%; margin-bottom:60px; }
+  .full img { width:100%; height:auto; display:block; border-radius:14px; }
+
+  .stats { display:flex; flex-direction:column; gap:40px; }
+  .design { display:flex; flex-direction:column; gap:80px; }
+
+  .hero-post { margin-bottom:40px; }
+  .hero-post img { width:100%; border-radius:14px; }
+
+  .grid { display:grid; grid-template-columns: repeat(2, 1fr); gap:20px; }
+  .grid img { width:100%; border-radius:10px; }
+
+  @media (max-width:700px){
+    h1 { font-size:42px; }
+    .grid { grid-template-columns:1fr; }
+  }
+</style>
+</head>
+<body>
+
+<section>
+  <h1>Jack Prentice</h1>
+  <p>Business Administration · Houghton University</p>
+</section>
+
+<section>
+  <h2>Stats</h2>
+  <div class="stats">
+    <div class="full"><img src="lab1_histogram.png"></div>
+    <div class="full"><img src="lab1_boxplot.png"></div>
+    <div class="full"><img src="lab1_freq_table.png"></div>
+    <div class="full"><img src="lab2_histogram.png"></div>
+    <div class="full"><img src="lab2_stats_table.png"></div>
+  </div>
+</section>
+
+<section>
+  <h2>Design</h2>
+
+  <div class="design">
+    <div class="full"><img src="PrenticeJack_Project01.jpg"></div>
+
+    <div class="full"><img src="PrenticeJack_Project02Sketch.jpeg"></div>
+    <div class="full"><img src="PrenticeJack_Project02.png"></div>
+
+    <p style="font-size:12px; letter-spacing:1px; text-transform:uppercase; color:#777;">
+      InDesign — Newsletter Layout
+    </p>
+
+    <div class="full"><img src="newsletter_page1.png"></div>
+    <div class="full"><img src="newsletter_page2.png"></div>
+  </div>
+</section>
+
+<section>
+  <h2>Freelance</h2>
+  <p>Social media & design for Houghton Athletics</p>
+
+  <div class="hero-post">
+    <img src="Shlop.png">
+  </div>
+
+  <div class="grid">
+    <img src="Lovelo.png">
+    <img src="Don Graffiti.png">
+    <img src="Houghton Fredonia.png">
+    <img src="Gameday 18.png">
+  </div>
+</section>
+
+</body>
+</html>
